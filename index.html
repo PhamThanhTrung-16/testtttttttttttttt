@@ -3,24 +3,40 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Tạp chí Nghệ Sĩ</title>
+  <title>Tạp chí Nghệ sĩ</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header>
     <h1>Tạp chí Nghệ Sĩ</h1>
-    <nav>
+    <a href="https://www.facebook.com/xuanhongminhlong?locale=vi_VN"><div class="hotline">📞 Hotline: 0909 123 456</div></a>
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="menu">
       <a href="index.html">Trang chủ</a>
       <a href="giaoduc.html">Giáo dục</a>
       <a href="thoitrang.html">Thời trang</a>
+      <a href="chinhtri.html">Chính trị</a>
+      <a href="kinhte.html">Kinh tế</a>
+      <a href="quocphong.html">Quốc phòng</a>
       <a href="lienhe.html">Liên hệ</a>
     </nav>
+    <nav >
+      <a href="index.html">Trang chủ</a>
+      <a href="giaoduc.html">Giáo dục</a>
+      <a href="thoitrang.html">Thời trang</a>
+      <a href="chinhtri.html">Chính trị</a>
+      <a href="kinhte.html">Kinh tế</a>
+      <a href="quocphong.html">Quốc phòng</a>
+      <a href="lienhe.html">Liên hệ</a>
+    </nav>
+    
+
   </header>
 
   <main class="container">
     <article class="card">
       <a href="nghesi/sontung.html">
-        <img src="img/sontung.png"  alt="Sơn Tùng M-TP" />
+        <img src="img/sontung.png"  alt="Sơn Tùng M-TP"  />
       </a>
       <h2><a href="nghesi/sontung.html">Sơn Tùng M-TP: Biểu tượng thời đại</a></h2>
       <p>Góc nhìn độc quyền về hành trình làm nên biểu tượng của một nghệ sĩ Việt mang tầm quốc tế.</p>
@@ -32,13 +48,8 @@
       <h2><a href="nghesi/soobin.html">Soobin: Ánh sáng mới của V-Pop</a></h2>
       <p>Soobin Hoàng Sơn và những bước chuyển mình chạm đến đỉnh cao nghệ thuật.</p>
     </article>
-    <article class="card">
-      <a href="nghesi/lisa.html">
-        <img src="img/lisa.png"  alt="Lisa Vogue France" />
-      </a>
-      <h2><a href="nghesi/lisa.html">Lisa trên trang bìa Vogue France</a></h2>
-      <p>Sự xuất hiện đầy mê hoặc của Lisa trên tạp chí thời trang danh tiếng khiến giới mộ điệu trầm trồ.</p>
-    </article>
+
+    
     <article class="card">
       <a href="nghesi/mytam.html">
         <img src="img/mytam.jpg" alt="Mỹ Tâm">
@@ -55,12 +66,19 @@
 Trấn Thành thể hiện được tầm ảnh hưởng của bản thân như thế nào.
 </p>
     </article>
+    <article class="card">
+      <a href="nghesi/lisa.html">
+        <img src="img/lisa.png"  alt="Lisa Vogue France" />
+      </a>
+      <h2><a href="nghesi/lisa.html">Lisa trên trang bìa Vogue France</a></h2>
+      <p>Sự xuất hiện đầy mê hoặc của Lisa trên tạp chí thời trang danh tiếng khiến giới mộ điệu trầm trồ.</p>
+    </article>
   </main>
 
   <footer>
     <p>&copy; 2025 Tạp chí Nghệ Sĩ |</p>
   </footer>
-
+<script src="java/java.js"></script>
   
 </body>
 </html>

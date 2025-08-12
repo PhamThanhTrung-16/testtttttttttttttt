@@ -10,12 +10,21 @@ header {
   color: white;
   padding: 20px;
   text-align: center;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: 'Times New Roman', Times, serif;
 }
 
 nav a {
   color: white;
   margin: 0 15px;
   text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-style: italic;
+}
+nav a:hover{
+  color: darkred;
 }
 
 .container {
@@ -103,3 +112,84 @@ body.dark-mode nav a {
   transform: scale(1.03);
   opacity: 0.9;
 }
+.hotline {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: crimson;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 999;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.hotline:hover {
+  background-color: darkred;
+}
+.menu-toggle {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background-color: crimson;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 16px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  z-index: 999;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.menu-toggle:hover{
+  background-color: lightcoral;
+}
+.menu {
+  display: none;
+  flex-direction: column;
+  position: fixed;
+  top: 60px;
+  left: 15px;
+  background-color: #333;
+  padding: 15px 10px;
+  border-radius: 8px;
+  z-index: 1000;
+  width: 220px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.menu.active {
+  display: flex;
+}
+.menu a:hover{
+  color: darkred;
+}
+.menu a{
+  padding: 15px 10px;
+  color: pink;
+  margin-bottom: 8px;
+  
+}
+.back{
+  text-transform: uppercase;
+   color: white;
+  background-color: crimson;
+  font-weight: bold;
+   padding: 10px;
+  font-family: 'Times New Roman', Times, serif;
+}
+.back:hover{
+  background-color: darkred;
+}
+.hidden {
+  display: none;
+}
+
+
+
+
+

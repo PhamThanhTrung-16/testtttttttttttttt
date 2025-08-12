@@ -1,142 +1,58 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Liên Hệ</title>
-  <style>
-   body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #f4f4f4;
-  color: #333;
-}
-
-header {
-  background-color: #111;
-  color: white;
-  padding: 20px;
-  text-align: center;
-}
-
-nav a {
-  color: white;
-  margin: 0 15px;
-  text-decoration: none;
-}
-
-.container {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  padding: 20px;
-  gap: 20px;
-}
-
-.card {
-  background-color: white;
-  border-radius: 8px;
-  overflow: hidden;
-  width: 300px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-  transition: transform 0.3s ease;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-}
-
-.card img {
-  width: 100%;
-  height: auto;
-}
-
-.card h2 {
-  margin: 10px;
-  font-size: 20px;
-}
-
-.card p {
-  margin: 10px;
-  font-size: 14px;
-  color: #555;
-}
-
-footer {
-  background-color: #111;
-  color: white;
-  text-align: center;
-  padding: 15px;
-}
-#scrollTopBtn, #toggleDark {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  z-index: 100;
-  background-color: #333;
-  color: white;
-  border: none;
-  padding: 10px 14px;
-  border-radius: 50%;
-  cursor: pointer;
-  font-size: 18px;
-  display: none;
-}
-#toggleDark {
-  right: 70px;
-}
-
-body.dark-mode {
-  background-color: #111;
-  color: #eee;
-}
-body.dark-mode header, body.dark-mode footer {
-  background-color: #222;
-}
-body.dark-mode .card {
-  background-color: #1c1c1c;
-}
-body.dark-mode nav a {
-  color: #ddd;
-}
-.card img {
-  width: 100%;
-  height: auto;
-  transition: transform 0.3s ease, opacity 0.3s ease;
-}
-
-.card:hover img {
-  transform: scale(1.03);
-  opacity: 0.9;
-}
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Liên hệ</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <header>
     <h1>Tạp chí Nghệ Sĩ</h1>
+        <a href="https://www.facebook.com/xuanhongminhlong?locale=vi_VN"><div class="hotline">📞 Hotline: 0909 123 456</div></a>
+     <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <nav id="mainNav" class="menu">
+      <a href="index.html">Trang chủ</a>
+      <a href="giaoduc.html">Giáo dục</a>
+      <a href="thoitrang.html">Thời trang</a>
+     
+      <a href="chinhtri.html">Chính trị</a>
+      <a href="kinhte.html">Kinh tế</a>
+      <a href="quocphong.html">Quốc phòng</a>
+       <a href="lienhe.html">Liên hệ</a>
+    </nav>
     <nav>
       <a href="/index.html">Trang chủ</a>
       <a href="/giaoduc.html">Giáo dục</a>
       <a href="thoitrang.html">Thời trang</a>
-      <a href="lienhe.html">Liên hệ</a>
+     
+      <a href="chinhtri.html">Chính trị</a>
+      <a href="kinhte.html">Kinh tế</a>
+      <a href="quocphong.html">Quốc phòng</a>
+       <a href="lienhe.html">Liên hệ</a>
     </nav>
   </header>
 
   <main class="detail">
     <h2>Thông tin liên Hệ:</h2>
-    <p>email:xuanhonhminhlong@gmail.com</p>
-    <p>email:tuyen150606@gmail.com</p>
-    <p>số điện thoại:0375120584</p>
-    <p>số điện thoại:0339617359</p>
+    <h3>Gmail:</h3>
+    <a href="mailto:trungdeptraiyla6a2@gmail.com">trungdeptraiyla6a2@gmail.com<br></a>
+    <a href="mailto:xuanhonhminhlong@gmail.com">xuanhonhminhlong@gmail.com<br></a>
+    <a href="mailto:tuyen150606@gmail.com">tuyen150606@gmail.com<br></a>
+    <h3>Số Điện Thoại</h3>
+    <a href="tel:0702450479">Phạm Thành Trung: 0702450479<br></a>
+    <a href="tel:0375120584">Đỗ Xuân Hồng: 0375120584<br></a>
+    <a href="tel:0339617359">Nguyễn Thanh Tuyên: 0339617359<br></a>
+   
+  
 
-    <div class="back">
-      <a href="/index.html">&larr; <strong>Quay về trang chủ</strong></a>
-    </div>
+     <a href="../index.html">   <button class="back" >Home</button></a>
   </main>
 
   <footer>
     <p>&copy; 2025 Tạp chí Nghệ Sĩ |</p>
   </footer>
+  <script src="java/java.js"></script>
 </body>
 </html>
